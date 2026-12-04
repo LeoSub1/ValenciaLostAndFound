@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Valencia City KLC Brand Colors -->
+    <color name="navy_primary">#0D253F</color>
+    <color name="navy_dark">#081829</color>
+    <color name="gold_secondary">#F5A623</color>
+    <color name="gold_dark">#D48806</color>
+    <color name="emerald_accent">#10B981</color>
+
+    <color name="light_bg">#F8FAFC</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+
+    <!-- Status Badges -->
+    <color name="status_pending">#F59E0B</color>
+    <color name="status_active">#3B82F6</color>
+    <color name="status_matched">#8B5CF6</color>
+    <color name="status_claimed">#10B981</color>
+    <color name="status_rejected">#EF4444</color>
+</resources>

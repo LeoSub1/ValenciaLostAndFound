@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_feed"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="@string/nav_feed" />
+
+    <item
+        android:id="@+id/nav_moderation"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="@string/nav_moderation" />
+
+    <item
+        android:id="@+id/nav_matching"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="@string/nav_matching" />
+
+    <item
+        android:id="@+id/nav_claims"
+        android:icon="@android:drawable/ic_menu_send"
+        android:title="@string/nav_claims" />
+
+    <item
+        android:id="@+id/nav_admin"
+        android:icon="@android:drawable/ic_menu_preferences"
+        android:title="@string/nav_admin" />
+</menu>

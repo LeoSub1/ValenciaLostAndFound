@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "412666061276",
+    "project_id": "valencia-city-lost-and-f-70c1a",
+    "storage_bucket": "valencia-city-lost-and-f-70c1a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:412666061276:android:08518c679326ffc1042f19",
+        "android_client_info": {
+          "package_name": "com.example.valencialostandfound"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA84JuLGJ9V28z3sfrxXetJtfB7kN9XoPY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

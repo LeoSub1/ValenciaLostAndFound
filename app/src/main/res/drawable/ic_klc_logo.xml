@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Shield Background -->
+    <path
+        android:fillColor="#0D253F"
+        android:pathData="M50,5 L90,20 L90,50 C90,75 50,95 50,95 C50,95 10,75 10,50 L10,20 Z" />
+
+    <!-- Gold Inner Accent Shield -->
+    <path
+        android:fillColor="#F5A623"
+        android:pathData="M50,11 L84,24 L84,48 C84,70 50,88 50,88 C50,88 16,70 16,48 L16,24 Z" />
+
+    <!-- Deep Blue Core -->
+    <path
+        android:fillColor="#0D253F"
+        android:pathData="M50,16 L78,27 L78,47 C78,65 50,82 50,82 C50,82 22,65 22,47 L22,27 Z" />
+
+    <!-- Magnifying Glass Search Handle & Circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,32 C50.6,32 56,37.4 56,44 C56,46.8 55,49.4 53.4,51.4 L64,62 L60,66 L49.4,55.4 C47.8,56.5 45.9,57.1 44,57.1 C37.4,57.1 32,51.7 32,45.1 C32,38.5 37.4,33.1 44,33.1 Z M44,37 C39.6,37 36,40.6 36,45 C36,49.4 39.6,53 44,53 C48.4,53 52,49.4 52,45 C52,40.6 48.4,37 44,37 Z" />
+
+    <!-- Star Emblem / Valencia City Gold Star -->
+    <path
+        android:fillColor="#F5A623"
+        android:pathData="M44,39.5 L45.2,42.5 L48.5,42.5 L45.8,44.5 L46.8,47.5 L44,45.5 L41.2,47.5 L42.2,44.5 L39.5,42.5 L42.8,42.5 Z" />
+</vector>

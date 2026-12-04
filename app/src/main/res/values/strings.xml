@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Valencia City Lost &amp; Found APP</string>
+    <string name="app_full_title">Valencia City Bukidnon Lost and Found System</string>
+    <string name="klc_tagline">KLC - Katiwala Lost-and-Found Center</string>
+    <string name="default_web_client_id">YOUR_DEFAULT_WEB_CLIENT_ID</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="sign_in_as_guest">Continue as Guest User</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_feed">Public Feed</string>
+    <string name="nav_moderation">Moderation Queue</string>
+    <string name="nav_matching">Auto Match</string>
+    <string name="nav_claims">Claims &amp; Delivery</string>
+    <string name="nav_admin">Admin &amp; Logs</string>
+</resources>
